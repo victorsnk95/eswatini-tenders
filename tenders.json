@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T04:05:30Z",
+ "updated": "2026-12-24T12:57:04Z",
  "log": [
-  "ESPPRA (official): 39 tenders",
+  "ESPPRA (official): 37 tenders",
   "EWADE: 10 tenders",
   "EWSC (Water Services Corporation): no tenders listed right now",
   "Royal Eswatini Sugar (RES): 1 tenders",
@@ -507,7 +507,7 @@
    "closing_text": "23 October 2026 (from document)",
    "posted": "2026-10",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "expired",
    "intel": {
@@ -528,7 +528,7 @@
    "closing_text": "",
    "posted": "2026-09",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -546,7 +546,7 @@
    "closing_text": "",
    "posted": "2026-07",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -564,7 +564,7 @@
    "closing_text": "",
    "posted": "2026-03",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -582,7 +582,7 @@
    "closing_text": "",
    "posted": "2026-02",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -600,7 +600,7 @@
    "closing_text": "",
    "posted": "2026-02",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -620,7 +620,7 @@
    "closing_text": "",
    "posted": "2026-01",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -640,7 +640,7 @@
    "closing_text": "30 October 2026 (from document)",
    "posted": "2026-10",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "expired",
    "intel": {
@@ -661,7 +661,7 @@
    "closing_text": "",
    "posted": "2026-07",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -682,7 +682,7 @@
    "closing_text": "",
    "posted": "2025-02",
    "source": "EWADE",
-   "last_seen": "2026-12-24T04:05:24Z",
+   "last_seen": "2026-12-24T12:56:58Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -980,7 +980,7 @@
    "closing": "2027-01-08",
    "closing_text": "Friday 8th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -1076,7 +1076,7 @@
    "closing": "2027-01-22",
    "closing_text": "Friday 22nd January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -1279,7 +1279,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1301,7 +1301,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1382,7 +1382,7 @@
    "closing": "2027-01-27",
    "closing_text": "Wednesday 27th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-27",
     "fee": "E1,000.00"
@@ -1428,7 +1428,7 @@
     "closing": "2026-12-24"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "743a9e19dc86": {
    "id": "743a9e19dc86",
@@ -1442,7 +1442,7 @@
    "closing": "2027-01-12",
    "closing_text": "Tuesday 12th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-12"
    },
@@ -1461,7 +1461,7 @@
    "closing": "2027-01-14",
    "closing_text": "Thursday 14th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-14",
     "site_visit": "2026-11-27",
@@ -1482,7 +1482,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-22",
@@ -1504,7 +1504,7 @@
    "closing": "2027-01-13",
    "closing_text": "Wednesday 13th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-13",
     "site_visit": "2027-01-13",
@@ -1525,7 +1525,7 @@
    "closing": "2027-01-19",
    "closing_text": "Tuesday 19th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-19",
     "site_visit": "2027-01-19",
@@ -1554,7 +1554,7 @@
     "fee": "E 1,500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "63b158598451": {
    "id": "63b158598451",
@@ -1568,7 +1568,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2027-01-06",
@@ -1622,7 +1622,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1644,7 +1644,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1666,7 +1666,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1688,7 +1688,7 @@
    "closing": "2027-01-15",
    "closing_text": "Friday 15th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-15",
     "security": "Mentioned in the document",
@@ -1709,7 +1709,7 @@
    "closing": "2027-01-18",
    "closing_text": "Monday 18th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-18",
     "site_visit": "2026-12-15",
@@ -1750,7 +1750,7 @@
    "closing": "2026-12-30",
    "closing_text": "Wednesday 30th December 2026 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2026-12-30",
     "site_visit": "2026-12-30",
@@ -1771,7 +1771,7 @@
    "closing": "2027-01-18",
    "closing_text": "Monday 18th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-18",
     "site_visit": "2027-01-18",
@@ -1792,7 +1792,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2027-01-06",
@@ -1814,7 +1814,7 @@
    "closing": "2027-01-14",
    "closing_text": "Thursday 14th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-14",
     "site_visit": "2027-01-14",
@@ -1860,7 +1860,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2026-12-17",
@@ -1923,7 +1923,7 @@
    "closing": "2027-01-08",
    "closing_text": "Friday 8th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-08",
     "fee": "E500.00"
@@ -1943,7 +1943,7 @@
    "closing": "2027-01-12",
    "closing_text": "Tuesday 12th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-12",
     "site_visit": "2026-12-09",
@@ -1965,7 +1965,7 @@
    "closing": "2027-01-12",
    "closing_text": "Tuesday 12th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-12",
     "site_visit": "2026-12-17",
@@ -1987,7 +1987,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2026-12-16",
@@ -2030,7 +2030,7 @@
    "closing": "2027-01-19",
    "closing_text": "Tuesday 19th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-19",
     "site_visit": "2027-01-19",
@@ -2052,7 +2052,7 @@
    "closing": "2027-01-13",
    "closing_text": "2027-01-13",
    "source": "Royal Eswatini Sugar (RES)",
-   "last_seen": "2026-12-24T04:05:28Z",
+   "last_seen": "2026-12-24T12:57:03Z",
    "is_new": false,
    "status": "open"
   },
@@ -2085,7 +2085,7 @@
    "closing": "2027-01-21",
    "closing_text": "Thursday 21st January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-08",
     "fee": "E500.00"
@@ -2105,7 +2105,7 @@
    "closing": "2027-01-20",
    "closing_text": "Wednesday 20th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-11",
     "fee": "E500.00"
@@ -2125,7 +2125,7 @@
    "closing": "2027-01-26",
    "closing_text": "Tuesday 26th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-26",
     "site_visit": "2027-01-12",
@@ -2146,7 +2146,7 @@
    "closing": "2027-01-26",
    "closing_text": "Tuesday 26th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-26",
     "site_visit": "2027-01-26",
@@ -2168,7 +2168,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -2190,7 +2190,7 @@
    "closing": "2027-02-19",
    "closing_text": "Friday 19th February 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-02-19",
     "site_visit": "2027-01-13",
@@ -2212,7 +2212,7 @@
    "closing": "2027-01-05",
    "closing_text": "Tuesday 5th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2026-12-30",
     "site_visit": "2027-01-05",
@@ -2234,7 +2234,7 @@
    "closing": "2027-01-14",
    "closing_text": "Thursday 14th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-14",
     "site_visit": "2027-01-14",
@@ -2256,7 +2256,7 @@
    "closing": "2027-01-20",
    "closing_text": "Wednesday 20th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2026-12-16",
@@ -2277,7 +2277,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-01-05",
     "site_visit": "2026-12-16"
@@ -2297,7 +2297,7 @@
    "closing": "2027-02-26",
    "closing_text": "Friday 26th February 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-24T04:05:21Z",
+   "last_seen": "2026-12-24T12:56:56Z",
    "intel": {
     "closing": "2027-02-26",
     "security": "Mentioned in the document",
