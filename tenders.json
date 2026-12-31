@@ -1,101 +1,13 @@
 {
- "updated": "2026-12-30T18:51:55Z",
+ "updated": "2026-12-31T00:44:45Z",
  "log": [
   "ESPPRA (official): 43 tenders",
   "EWADE: 10 tenders",
   "EWSC (Water Services Corporation): no tenders listed right now",
   "Royal Eswatini Sugar (RES): 1 tenders",
-  "Ubombo Sugar: no tenders listed right now",
-  "X-ray: read 1 tender documents"
+  "Ubombo Sugar: no tenders listed right now"
  ],
  "tenders": {
-  "dddaf1c20624": {
-   "id": "dddaf1c20624",
-   "first_seen": "2026-11-12T22:58:47Z",
-   "title": "Procurement of Fire Systems Assessment Services for KM III IA",
-   "url": "https://esppra.co.sz/documents/tenders/Eswatini%20Civil%20Aviation%20Authority%20_ESWACAA_/tender_20261021_090449_b085ef9be55e2c2c.pdf",
-   "entity": "Eswatini Civil Aviation Authority (ESWACAA)",
-   "reference": "Tender No.22 of 2026/2027",
-   "method": "Request For Proposal",
-   "type": "Open Tender",
-   "closing": "2026-11-30",
-   "closing_text": "Monday 30th November 2026 12:00 pm",
-   "source": "ESPPRA (official)",
-   "last_seen": "2026-11-30T05:06:11Z",
-   "is_new": false,
-   "status": "expired",
-   "intel": {
-    "closing": "2026-11-30",
-    "site_visit": "2026-11-30",
-    "security": "Mentioned in the document",
-    "fee": "E500.00"
-   }
-  },
-  "5f7f657a44b4": {
-   "id": "5f7f657a44b4",
-   "first_seen": "2026-11-12T22:58:47Z",
-   "title": "Consultancy services for the Development of ESWACAA Inclusive Business Development Strategy",
-   "url": "https://esppra.co.sz/documents/tenders/Eswatini%20Civil%20Aviation%20Authority%20_ESWACAA_/tender_20261022_090225_d7fea7c01e183d26.pdf",
-   "entity": "Eswatini Civil Aviation Authority (ESWACAA)",
-   "reference": "Tender No.16 of 2026/27",
-   "method": "Request For Proposal",
-   "type": "Open Tender",
-   "closing": "2026-11-30",
-   "closing_text": "Monday 30th November 2026 12:00 pm",
-   "source": "ESPPRA (official)",
-   "last_seen": "2026-11-30T05:06:11Z",
-   "is_new": false,
-   "status": "expired",
-   "intel": {
-    "closing": "2026-11-30",
-    "site_visit": "2026-11-30",
-    "security": "Mentioned in the document",
-    "fee": "E500.00"
-   }
-  },
-  "401f79375481": {
-   "id": "401f79375481",
-   "first_seen": "2026-11-12T22:58:47Z",
-   "title": "Consultancy Services to Conduct ESERA Stakeholder Perception and Customer Satisfaction Survey",
-   "url": "https://esppra.co.sz/documents/tenders/Eswatini%20Energy%20Regulatory%20Authority/tender_20261028_133713_5761cd4c7268daf7.pdf",
-   "entity": "Eswatini Energy Regulatory Authority",
-   "reference": "ESERA/RFP/03/2026/27",
-   "method": "Request For Proposal",
-   "type": "Open Tender",
-   "closing": "2026-11-30",
-   "closing_text": "Monday 30th November 2026 12:00 pm",
-   "source": "ESPPRA (official)",
-   "last_seen": "2026-11-30T05:06:11Z",
-   "is_new": false,
-   "status": "expired",
-   "intel": {
-    "closing": "2026-11-30",
-    "site_visit": "2026-11-30",
-    "security": "Mentioned in the document"
-   }
-  },
-  "2c299f37cc1e": {
-   "id": "2c299f37cc1e",
-   "first_seen": "2026-11-12T22:58:47Z",
-   "title": "PREPARATION OF A FIVE-YEAR INTEGRATED DEVELOPMENT PLAN (IDP) AND YEARLY IMPLEMENTATION PLAN FOR LAVUMISA TOWN BOARD",
-   "url": "https://esppra.co.sz/documents/tenders/LAVUMISA%20TOWN%20BOARD/tender_20261030_142646_5e2d5ea147aa6dc0.pdf",
-   "entity": "LAVUMISA TOWN BOARD",
-   "reference": "TENDER NO. 3/2026-20267",
-   "method": "Request For Proposal",
-   "type": "Open Tender",
-   "closing": "2026-11-30",
-   "closing_text": "Monday 30th November 2026 12:00 pm",
-   "source": "ESPPRA (official)",
-   "last_seen": "2026-11-30T05:06:11Z",
-   "is_new": false,
-   "status": "expired",
-   "intel": {
-    "closing": "2026-11-30",
-    "site_visit": "2026-11-30",
-    "security": "Mentioned in the document",
-    "fee": "E500.00"
-   }
-  },
   "25393243a491": {
    "id": "25393243a491",
    "first_seen": "2026-11-12T22:58:47Z",
@@ -295,7 +207,7 @@
    "source": "ESPPRA (official)",
    "last_seen": "2026-12-01T08:06:06Z",
    "is_new": false,
-   "status": "removed",
+   "status": "expired",
    "intel": {
     "closing": "2026-12-30",
     "security": "Mentioned in the document",
@@ -356,7 +268,7 @@
    "closing_text": "23 October 2026 (from document)",
    "posted": "2026-10",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "expired",
    "intel": {
@@ -377,7 +289,7 @@
    "closing_text": "",
    "posted": "2026-09",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -395,7 +307,7 @@
    "closing_text": "",
    "posted": "2026-07",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -413,7 +325,7 @@
    "closing_text": "",
    "posted": "2026-03",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -431,7 +343,7 @@
    "closing_text": "",
    "posted": "2026-02",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -449,7 +361,7 @@
    "closing_text": "",
    "posted": "2026-02",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -469,7 +381,7 @@
    "closing_text": "",
    "posted": "2026-01",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -489,7 +401,7 @@
    "closing_text": "30 October 2026 (from document)",
    "posted": "2026-10",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "expired",
    "intel": {
@@ -510,7 +422,7 @@
    "closing_text": "",
    "posted": "2026-07",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -531,7 +443,7 @@
    "closing_text": "",
    "posted": "2025-02",
    "source": "EWADE",
-   "last_seen": "2026-12-30T18:51:48Z",
+   "last_seen": "2026-12-31T00:44:38Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -768,7 +680,7 @@
    "closing": "2027-01-08",
    "closing_text": "Friday 8th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -793,25 +705,6 @@
    "last_seen": "2026-12-04T16:31:26Z",
    "is_new": false,
    "status": "expired"
-  },
-  "77b459ca7216": {
-   "id": "77b459ca7216",
-   "first_seen": "2026-11-18T14:47:40Z",
-   "title": "Revamping, Upgrading, Expansion and Management of Pigg\u2019s Peak Club",
-   "url": "https://esppra.co.sz/documents/tenders/Pigg_s%20Peak%20Town%20Council/tender_20261118_152608_a5f0d352d7b60a8d.pdf",
-   "entity": "Pigg\u2019s Peak Town Council",
-   "reference": "PPKTCEOI/1/2026",
-   "method": "Request For Information",
-   "type": "Open Tender",
-   "closing": "2026-11-30",
-   "closing_text": "Monday 30th November 2026 12:00 pm",
-   "source": "ESPPRA (official)",
-   "last_seen": "2026-11-30T05:06:11Z",
-   "is_new": false,
-   "status": "expired",
-   "intel": {
-    "closing": "2026-11-30"
-   }
   },
   "b8f1ccf55f69": {
    "id": "b8f1ccf55f69",
@@ -864,7 +757,7 @@
    "closing": "2027-01-22",
    "closing_text": "Friday 22nd January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -1033,28 +926,6 @@
    "is_new": false,
    "status": "expired"
   },
-  "96f5f346ea32": {
-   "id": "96f5f346ea32",
-   "first_seen": "2026-11-24T14:25:03Z",
-   "title": "INSTALLATION OF 1No. 30M ELECTRICITY POWERED HIGH MAST",
-   "url": "https://esppra.co.sz/documents/tenders/LAVUMISA%20TOWN%20BOARD/tender_20261124_124423_889f3337246527f6.pdf",
-   "entity": "LAVUMISA TOWN BOARD",
-   "reference": "TENDER NO. 5 OF 2026/2027",
-   "method": "Request For Tender",
-   "type": "Open Tender",
-   "closing": "2026-11-30",
-   "closing_text": "Monday 30th November 2026 12:00 pm",
-   "source": "ESPPRA (official)",
-   "last_seen": "2026-11-30T05:06:11Z",
-   "intel": {
-    "closing": "2026-11-30",
-    "site_visit": "2026-11-13",
-    "security": "E7, 000",
-    "fee": "E500"
-   },
-   "is_new": false,
-   "status": "expired"
-  },
   "de265affadfc": {
    "id": "de265affadfc",
    "first_seen": "2026-11-24T14:25:03Z",
@@ -1067,7 +938,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1089,7 +960,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1156,7 +1027,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "removed"
+   "status": "expired"
   },
   "607912a42743": {
    "id": "607912a42743",
@@ -1170,7 +1041,7 @@
    "closing": "2027-01-27",
    "closing_text": "Wednesday 27th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-27",
     "fee": "E1,000.00"
@@ -1230,7 +1101,7 @@
    "closing": "2027-01-12",
    "closing_text": "Tuesday 12th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-12"
    },
@@ -1249,7 +1120,7 @@
    "closing": "2027-01-14",
    "closing_text": "Thursday 14th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-14",
     "site_visit": "2026-11-27",
@@ -1270,7 +1141,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-22",
@@ -1292,7 +1163,7 @@
    "closing": "2027-01-13",
    "closing_text": "Wednesday 13th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-13",
     "site_visit": "2027-01-13",
@@ -1313,7 +1184,7 @@
    "closing": "2027-01-19",
    "closing_text": "Tuesday 19th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-19",
     "site_visit": "2027-01-19",
@@ -1356,7 +1227,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2027-01-06",
@@ -1410,7 +1281,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1432,7 +1303,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1454,7 +1325,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 9:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1476,7 +1347,7 @@
    "closing": "2027-01-15",
    "closing_text": "Friday 15th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-15",
     "security": "Mentioned in the document",
@@ -1497,7 +1368,7 @@
    "closing": "2027-01-18",
    "closing_text": "Monday 18th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-18",
     "site_visit": "2026-12-15",
@@ -1545,7 +1416,7 @@
     "security": "Mentioned in the document"
    },
    "is_new": false,
-   "status": "removed"
+   "status": "expired"
   },
   "5e6b3ee2d582": {
    "id": "5e6b3ee2d582",
@@ -1559,7 +1430,7 @@
    "closing": "2027-01-18",
    "closing_text": "Monday 18th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-18",
     "site_visit": "2027-01-18",
@@ -1580,7 +1451,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2027-01-06",
@@ -1602,7 +1473,7 @@
    "closing": "2027-01-14",
    "closing_text": "Thursday 14th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-14",
     "site_visit": "2027-01-14",
@@ -1648,7 +1519,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2026-12-17",
@@ -1711,7 +1582,7 @@
    "closing": "2027-01-08",
    "closing_text": "Friday 8th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-08",
     "fee": "E500.00"
@@ -1731,7 +1602,7 @@
    "closing": "2027-01-12",
    "closing_text": "Tuesday 12th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-12",
     "site_visit": "2026-12-09",
@@ -1753,7 +1624,7 @@
    "closing": "2027-01-12",
    "closing_text": "Tuesday 12th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-12",
     "site_visit": "2026-12-17",
@@ -1775,7 +1646,7 @@
    "closing": "2027-01-06",
    "closing_text": "Wednesday 6th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2026-12-16",
@@ -1818,7 +1689,7 @@
    "closing": "2027-01-19",
    "closing_text": "Tuesday 19th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-19",
     "site_visit": "2027-01-19",
@@ -1840,7 +1711,7 @@
    "closing": "2027-01-13",
    "closing_text": "2027-01-13",
    "source": "Royal Eswatini Sugar (RES)",
-   "last_seen": "2026-12-30T18:51:51Z",
+   "last_seen": "2026-12-31T00:44:43Z",
    "is_new": false,
    "status": "open"
   },
@@ -1873,7 +1744,7 @@
    "closing": "2027-01-21",
    "closing_text": "Thursday 21st January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-08",
     "fee": "E500.00"
@@ -1893,7 +1764,7 @@
    "closing": "2027-01-20",
    "closing_text": "Wednesday 20th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-11",
     "fee": "E500.00"
@@ -1913,7 +1784,7 @@
    "closing": "2027-01-26",
    "closing_text": "Tuesday 26th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-26",
     "site_visit": "2027-01-12",
@@ -1934,7 +1805,7 @@
    "closing": "2027-01-26",
    "closing_text": "Tuesday 26th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-26",
     "site_visit": "2027-01-26",
@@ -1956,7 +1827,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-29",
     "site_visit": "2027-01-29",
@@ -1978,7 +1849,7 @@
    "closing": "2027-02-19",
    "closing_text": "Friday 19th February 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-02-19",
     "site_visit": "2027-01-13",
@@ -2000,7 +1871,7 @@
    "closing": "2027-01-05",
    "closing_text": "Tuesday 5th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2026-12-30",
     "site_visit": "2027-01-05",
@@ -2022,7 +1893,7 @@
    "closing": "2027-01-14",
    "closing_text": "Thursday 14th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-14",
     "site_visit": "2027-01-14",
@@ -2044,7 +1915,7 @@
    "closing": "2027-01-20",
    "closing_text": "Wednesday 20th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-06",
     "site_visit": "2026-12-16",
@@ -2065,7 +1936,7 @@
    "closing": "2027-01-29",
    "closing_text": "Friday 29th January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-05",
     "site_visit": "2026-12-16"
@@ -2085,7 +1956,7 @@
    "closing": "2027-02-26",
    "closing_text": "Friday 26th February 2027 11:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-02-26",
     "security": "Mentioned in the document",
@@ -2106,7 +1977,7 @@
    "closing": "2027-01-14",
    "closing_text": "Thursday 14th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-14",
     "site_visit": "2027-01-14",
@@ -2128,7 +1999,7 @@
    "closing": "2027-01-22",
    "closing_text": "Friday 22nd January 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-22",
     "site_visit": "2027-01-22",
@@ -2150,7 +2021,7 @@
    "closing": "2027-01-26",
    "closing_text": "Tuesday 26th January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-26",
     "site_visit": "2027-01-12",
@@ -2171,7 +2042,7 @@
    "closing": "2027-01-22",
    "closing_text": "Friday 22nd January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-22",
     "site_visit": "2027-01-22",
@@ -2193,7 +2064,7 @@
    "closing": "2027-02-03",
    "closing_text": "Wednesday 3rd February 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-02-03",
     "site_visit": "2027-01-13",
@@ -2215,7 +2086,7 @@
    "closing": "2027-02-19",
    "closing_text": "Friday 19th February 2027 12:00 pm",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-02-19",
     "site_visit": "2027-02-19",
@@ -2257,13 +2128,13 @@
    "closing": "2027-01-21",
    "closing_text": "Thursday 21st January 2027 10:00 am",
    "source": "ESPPRA (official)",
-   "last_seen": "2026-12-30T18:51:45Z",
+   "last_seen": "2026-12-31T00:44:35Z",
    "intel": {
     "closing": "2027-01-21",
     "site_visit": "2027-01-05",
     "security": "Mentioned in the document"
    },
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   }
  }
