@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T00:44:45Z",
+ "updated": "2026-12-31T08:47:55Z",
  "log": [
-  "ESPPRA (official): 43 tenders",
+  "ESPPRA (official): FAILED (522 Server Error: <none> for url: https://esppra.co.sz/tender.php?Page=1&txtKeyword=)",
   "EWADE: 10 tenders",
   "EWSC (Water Services Corporation): no tenders listed right now",
   "Royal Eswatini Sugar (RES): 1 tenders",
@@ -268,7 +268,7 @@
    "closing_text": "23 October 2026 (from document)",
    "posted": "2026-10",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "expired",
    "intel": {
@@ -289,7 +289,7 @@
    "closing_text": "",
    "posted": "2026-09",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -307,7 +307,7 @@
    "closing_text": "",
    "posted": "2026-07",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -325,7 +325,7 @@
    "closing_text": "",
    "posted": "2026-03",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -343,7 +343,7 @@
    "closing_text": "",
    "posted": "2026-02",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {}
@@ -361,7 +361,7 @@
    "closing_text": "",
    "posted": "2026-02",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -381,7 +381,7 @@
    "closing_text": "",
    "posted": "2026-01",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -401,7 +401,7 @@
    "closing_text": "30 October 2026 (from document)",
    "posted": "2026-10",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "expired",
    "intel": {
@@ -422,7 +422,7 @@
    "closing_text": "",
    "posted": "2026-07",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -443,7 +443,7 @@
    "closing_text": "",
    "posted": "2025-02",
    "source": "EWADE",
-   "last_seen": "2026-12-31T00:44:38Z",
+   "last_seen": "2026-12-31T08:47:49Z",
    "is_new": false,
    "status": "open",
    "intel": {
@@ -682,7 +682,7 @@
    "source": "ESPPRA (official)",
    "last_seen": "2026-12-31T00:44:35Z",
    "is_new": false,
-   "status": "open",
+   "status": "removed",
    "intel": {
     "closing": "2027-01-08",
     "site_visit": "2026-11-25",
@@ -759,7 +759,7 @@
    "source": "ESPPRA (official)",
    "last_seen": "2026-12-31T00:44:35Z",
    "is_new": false,
-   "status": "open",
+   "status": "removed",
    "intel": {
     "closing": "2027-01-22",
     "site_visit": "2026-11-24",
@@ -946,7 +946,7 @@
     "fee": "E1500"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "5f6e5509bca7": {
    "id": "5f6e5509bca7",
@@ -968,7 +968,7 @@
     "fee": "E1000"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "21b9a9d91b35": {
    "id": "21b9a9d91b35",
@@ -1047,7 +1047,7 @@
     "fee": "E1,000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "309d4869ab46": {
    "id": "309d4869ab46",
@@ -1106,7 +1106,7 @@
     "closing": "2027-01-12"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "9a8465e9220b": {
    "id": "9a8465e9220b",
@@ -1127,7 +1127,7 @@
     "security": "Mentioned in the document"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "4ad916ff68f5": {
    "id": "4ad916ff68f5",
@@ -1149,7 +1149,7 @@
     "fee": "E500"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "f6afbcc02304": {
    "id": "f6afbcc02304",
@@ -1170,7 +1170,7 @@
     "security": "Mentioned in the document"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "f3de16d9ed44": {
    "id": "f3de16d9ed44",
@@ -1191,7 +1191,7 @@
     "fee": "E650.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "6ea3a1c62d55": {
    "id": "6ea3a1c62d55",
@@ -1235,7 +1235,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "73bc885359c3": {
    "id": "73bc885359c3",
@@ -1289,7 +1289,7 @@
     "fee": "E1500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "afc63e2a89aa": {
    "id": "afc63e2a89aa",
@@ -1311,7 +1311,7 @@
     "fee": "E1000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "0d937b9aad36": {
    "id": "0d937b9aad36",
@@ -1333,7 +1333,7 @@
     "fee": "E1500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "73a8c096f781": {
    "id": "73a8c096f781",
@@ -1354,7 +1354,7 @@
     "fee": "E1,000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "fa9dfb5bb24f": {
    "id": "fa9dfb5bb24f",
@@ -1376,7 +1376,7 @@
     "fee": "E1,500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "7a92ef901ca0": {
    "id": "7a92ef901ca0",
@@ -1437,7 +1437,7 @@
     "security": "Mentioned in the document"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "49011a12ea23": {
    "id": "49011a12ea23",
@@ -1459,7 +1459,7 @@
     "fee": "E1,000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "9eae3b1383d9": {
    "id": "9eae3b1383d9",
@@ -1481,7 +1481,7 @@
     "fee": "E500"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "cc8402a73690": {
    "id": "cc8402a73690",
@@ -1527,7 +1527,7 @@
     "fee": "E350"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "477fe6e051b8": {
    "id": "477fe6e051b8",
@@ -1588,7 +1588,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "c0bdef76c39c": {
    "id": "c0bdef76c39c",
@@ -1610,7 +1610,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "9ecd7a27836a": {
    "id": "9ecd7a27836a",
@@ -1632,7 +1632,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "6a32983fe4e3": {
    "id": "6a32983fe4e3",
@@ -1654,7 +1654,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "20bb4bb0d1c6": {
    "id": "20bb4bb0d1c6",
@@ -1697,7 +1697,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "f727b034e56f": {
    "id": "f727b034e56f",
@@ -1711,7 +1711,7 @@
    "closing": "2027-01-13",
    "closing_text": "2027-01-13",
    "source": "Royal Eswatini Sugar (RES)",
-   "last_seen": "2026-12-31T00:44:43Z",
+   "last_seen": "2026-12-31T08:47:53Z",
    "is_new": false,
    "status": "open"
   },
@@ -1750,7 +1750,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "ce20d7f7a68d": {
    "id": "ce20d7f7a68d",
@@ -1770,7 +1770,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "9cdd49c6b6fa": {
    "id": "9cdd49c6b6fa",
@@ -1791,7 +1791,7 @@
     "security": "E5,000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "bacd73611f3e": {
    "id": "bacd73611f3e",
@@ -1813,7 +1813,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "15ca8c72e2c8": {
    "id": "15ca8c72e2c8",
@@ -1835,7 +1835,7 @@
     "fee": "E1000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "f0189d482ef0": {
    "id": "f0189d482ef0",
@@ -1857,7 +1857,7 @@
     "fee": "E1,000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "461829b69cf2": {
    "id": "461829b69cf2",
@@ -1879,7 +1879,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "60a71d0521c0": {
    "id": "60a71d0521c0",
@@ -1901,7 +1901,7 @@
     "fee": "E1000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "ce8383961110": {
    "id": "ce8383961110",
@@ -1922,7 +1922,7 @@
     "security": "Mentioned in the document"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "3ba4682a1187": {
    "id": "3ba4682a1187",
@@ -1942,7 +1942,7 @@
     "site_visit": "2026-12-16"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "d064529cfd23": {
    "id": "d064529cfd23",
@@ -1963,7 +1963,7 @@
     "fee": "E1,000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "6557c6844302": {
    "id": "6557c6844302",
@@ -1985,7 +1985,7 @@
     "fee": "E1000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "06288630d676": {
    "id": "06288630d676",
@@ -2007,7 +2007,7 @@
     "fee": "E500"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "7ca83f0e205f": {
    "id": "7ca83f0e205f",
@@ -2028,7 +2028,7 @@
     "security": "E1,000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "1ba3ce04bd26": {
    "id": "1ba3ce04bd26",
@@ -2050,7 +2050,7 @@
     "fee": "E500.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "9776601497a8": {
    "id": "9776601497a8",
@@ -2072,7 +2072,7 @@
     "fee": "E1000.00"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "19e5b4a2424e": {
    "id": "19e5b4a2424e",
@@ -2093,7 +2093,7 @@
     "security": "Mentioned in the document"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   },
   "8fd9a87ed72c": {
    "id": "8fd9a87ed72c",
@@ -2135,7 +2135,7 @@
     "security": "Mentioned in the document"
    },
    "is_new": false,
-   "status": "open"
+   "status": "removed"
   }
  }
 }
